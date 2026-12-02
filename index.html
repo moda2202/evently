@@ -118,7 +118,7 @@
 
 
     <!-- Main content -->
-    <main>
+    <main class="full-width content-grid">
         
         <section class="hero">
             <div class="hero-content">
@@ -143,18 +143,41 @@
 
         </section>
 
-        Hitta rätt evenemang
+        <section class="search full-width " id="search">
+              
 
-        Sökord
-        Kategori
-        Alla kategorier
-        Konsert
-        Marknad
-        Workshop
-        Familj
-        Sport / Hälsa
-        Datum
-        Sök evenemang
+            <h2 >Hitta rätt evenemang</h2>
+            
+            <form class="form" action="#" method="get">
+              
+                <div class="form-field">
+                    <label for="search-keyword">Sökord</label>
+                    <input type="text" id="search-keyword" name="search-keyword" placeholder="Skriv ett sökord">
+                </div>
+                
+
+                <div class="form-field">
+                    <label for="search-category">Kategori</label>
+                <select id="search-category" name="search-category">
+                    <option value="">Alla kategorier</option>
+                    <option value="konsert">Konsert</option>
+                    <option value="marknad">Marknad</option>
+                    <option value="workshop">Workshop</option>
+                    <option value="familj">Familj</option>
+                    <option value="sport">Sport / Hälsa</option>
+                </select>
+                </div>
+                
+
+                <div class="form-field">
+                    <label for="search-date">Datum</label>
+                    <input type="date" id="search-date" name="search-date">
+                </div>
+                <button type="submit">Sök evenemang</button>
+            </form>
+        </section>
+        
+        
 
         Populära evenemang
         Se alla evenemang
