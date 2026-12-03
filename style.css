@@ -439,6 +439,48 @@ header nav a[aria-current="page"] {
   color: var(--blue-800);
 }
 
+/* ==== benefits section ==== */
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding-block: 2rem;
+}
+.benefits-section {
+  background-color: var(--mint-50);
+  text-align: start;
+}
+
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.benefit-text {
+  h3 {
+    font-size: clamp(1rem, 3vw, 1.125rem);
+    font-weight: 600;
+    line-height: 1.25;
+    margin-block-end: 0.25rem;
+  }
+
+  p {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+  }
+}
+
+.benefit > svg {
+  flex-shrink: 0;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 1rem;
+  border-radius: 50%;
+  background-color: var(--mint-200);
+}
+
 /* ==== small screan view ==== */
 
 @media (width < 53rem) {
@@ -478,7 +520,14 @@ header nav a[aria-current="page"] {
       grid-column: span 3;
     }
   }
+
+  /* ==== Benefits section ==== */
+  .benefit {
+    flex-direction: column;
+    text-align: center;
+  }
 }
+
 @media (width < 29rem) {
   /* ==== Search section ==== */
 
@@ -495,5 +544,10 @@ header nav a[aria-current="page"] {
 
   .content-grid {
     --padding-inline: 0.75rem;
+  }
+
+  /* ==== Benefits section ==== */
+  .benefits-grid {
+    grid-template-columns: 1fr;
   }
 }
