@@ -288,7 +288,7 @@ header nav a[aria-current="page"] {
   gap: 0.5rem;
   aspect-ratio: 5 / 4;
   align-self: start;
-  padding-block-end: 3rem;
+  padding-block-end: 2rem;
 
   img {
     inline-size: 100%;
@@ -317,7 +317,7 @@ header nav a[aria-current="page"] {
   padding-block: 2rem;
 
   h2 {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     font-weight: 800;
     line-height: 1;
     margin-block-end: 1.5rem;
@@ -353,6 +353,90 @@ header nav a[aria-current="page"] {
     border-radius: 0.2rem;
     border: 1px solid var(--gray-300);
   }
+}
+
+/* ==== Events section ==== */
+.events-section-header {
+  display: flex;
+  justify-content: space-between;
+  padding-block: 1rem;
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1;
+  }
+  a {
+    color: var(--purple-800);
+    font-size: clamp(0.8125rem, 0.4375rem + 2vw, 1rem);
+    font-weight: 600;
+    white-space: nowrap;
+    align-self: end;
+  }
+}
+
+.event-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem;
+}
+
+.event-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--gray-300);
+  border-radius: 0.5rem;
+  overflow: hidden;
+
+  position: relative;
+}
+
+.event-heart {
+  position: absolute;
+  color: var(--white);
+  right: 0.75rem;
+  top: 0.75rem;
+}
+.event-info {
+  padding-block: 1rem 0.9rem;
+  padding-inline: 0.7rem;
+
+  h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.25;
+    margin-block-end: 0.25rem;
+  }
+
+  p {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+  }
+}
+
+.event-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-block-end: 0.5rem;
+}
+.event-meta .badge {
+  background-color: oklch(from currentColor 94% 0.03 h);
+}
+
+.event-card:nth-child(2) .badge {
+  color: var(--emerald-800);
+}
+
+.event-card:nth-child(3) .badge {
+  color: var(--orange-800);
+}
+
+.event-card:nth-child(4) .badge {
+  color: var(--pink-800);
+}
+
+.event-card:nth-child(5) .badge {
+  color: var(--blue-800);
 }
 
 /* ==== small screan view ==== */
@@ -405,5 +489,11 @@ header nav a[aria-current="page"] {
     .form-field:nth-child(3) {
       grid-column: auto;
     }
+  }
+
+  /* ==== Events section ==== */
+
+  .content-grid {
+    --padding-inline: 0.75rem;
   }
 }
