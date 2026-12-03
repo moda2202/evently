@@ -102,7 +102,11 @@ Berätta i korthet:
 
 ## License & Attribution
 
-**Code:** My original contributions are licensed under the MIT License.
+**Code:** My original HTML and CSS contributions, including the responsive layouts for the event cards and footer, are licensed under the [MIT License](LICENSE).
+
+**Design & Educational Materials:** This project is based on an educational exercise by Lexicon. Designs, instructions, starter code, and assets owned by Lexicon are © Lexicon. All rights reserved. These materials are not covered by my chosen license. See [COPYRIGHT.md](COPYRIGHT.md) for details.
+
+**Third-Party Materials:** This project uses the Inter and Poppins fonts from Google Fonts and photographs from Unsplash provided via [Lorem Picsum](https://picsum.photos/). These resources remain subject to their respective licenses.
 
 **Design & Educational Materials:** This project is based on an educational exercise by Lexicon. Designs, instructions, starter code, and assets owned by Lexicon are © Lexicon. All rights reserved. These materials are not covered by my chosen license. See [COPYRIGHT.md](COPYRIGHT.md) for details.
 
