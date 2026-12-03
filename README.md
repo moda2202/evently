@@ -108,6 +108,3 @@ Berätta i korthet:
 
 **Third-Party Materials:** This project uses the Inter and Poppins fonts from Google Fonts and photographs from Unsplash provided via [Lorem Picsum](https://picsum.photos/). These resources remain subject to their respective licenses.
 
-**Design & Educational Materials:** This project is based on an educational exercise by Lexicon. Designs, instructions, starter code, and assets owned by Lexicon are © Lexicon. All rights reserved. These materials are not covered by my chosen license. See [COPYRIGHT.md](COPYRIGHT.md) for details.
-
-**Third-Party Materials:** This project uses the Inter and Poppins fonts from Google Fonts. Third-party resources remain subject to their respective licenses and attribution requirements.
