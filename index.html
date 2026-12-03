@@ -3,18 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+    name="description"
+    content="Upptäck lokala evenemang i Göteborg med Evently. Hitta konserter, marknader och workshops och planera vad du vill göra i helgen."
+    />
     <title>Evently - Hitta lokala evenemang du kommer älska</title>
     <!-- Google Fonts Preconnect and Links for Variable Fonts: Inter and Poppins -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=optional"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body class="content-grid">
+
+    <a href="#main-content" class="skip-link">Hoppa till huvudinnehåll</a>
+
     <!-- Header -->
     <header class="header">
       <a class="logo" href="index.html">
@@ -83,7 +90,7 @@
     </header>
 
     <!-- Main content -->
-    <main class="full-width content-grid">
+    <main id="main-content" class="full-width content-grid"  tabindex="-1">
       <section class="hero">
         <div class="hero-content">
           <span class="badge">Upptäck. Upplev. Minns.</span>
@@ -104,20 +111,20 @@
           <img
             class="item"
             grid-area="image1"
-            src="https://picsum.photos/id/117/400/550"
-            alt=""
+            src="https://picsum.photos/id/117/400/550" width="400" height="550"
+            alt="Publik framför en upplyst konsertscen"
           />
           <img
             class="item"
             grid-area="image2"
-            src="https://picsum.photos/id/96/400/550"
-            alt=""
+            src="https://picsum.photos/id/96/400/550" width="400" height="550"
+            alt="Svart spelkontroll med en röd lampa"
           />
           <img
             class="item"
             grid-area="image3"
-            src="https://picsum.photos/id/92/400/550"
-            alt=""
+            src="https://picsum.photos/id/92/400/550" width="400" height="550"
+            alt="Små stenar på en strand med havet i bakgrunden"
           />
         </div>
       </section>
@@ -164,7 +171,7 @@
 
         <div class="event-cards-grid">
           <article class="event-card">
-            <img src="https://picsum.photos/id/318/600/300" alt="" />
+            <img src="https://picsum.photos/id/318/600/300" width="600" height="300" alt="Eiffeltornet med en fågel i förgrunden" />
             <!-- heart icon -->
             <svg
               class="event-heart"
@@ -193,7 +200,7 @@
           </article>
 
           <article class="event-card">
-            <img src="https://picsum.photos/id/43/600/300" alt="" />
+            <img src="https://picsum.photos/id/43/600/300" width="600" height="300" alt="Upplyst bro med stadens höghus i bakgrunden" />
             <!-- heart icon -->
             <svg
               class="event-heart"
@@ -222,7 +229,7 @@
           </article>
 
           <article class="event-card">
-            <img src="https://picsum.photos/id/195/600/300" alt="" />
+            <img src="https://picsum.photos/id/195/600/300" width="600" height="300" alt="Smal gata med ljusslingor mellan husen" />
             <!-- heart icon -->
             <svg
               class="event-heart"
@@ -251,7 +258,7 @@
           </article>
 
           <article class="event-card">
-            <img src="https://picsum.photos/id/268/600/300" alt="" />
+            <img src="https://picsum.photos/id/268/600/300" width="600" height="300" alt="Trätrappa mellan gräsklädda sanddyner vid havet" />
             <!-- heart icon -->
             <svg
               class="event-heart"
@@ -280,7 +287,7 @@
           </article>
 
           <article class="event-card">
-            <img src="https://picsum.photos/id/276/600/300" alt="" />
+            <img src="https://picsum.photos/id/276/600/300" width="600" height="300" alt="Bred stentrappa som försvinner i dimman" />
             <!-- heart icon -->
             <svg
               class="event-heart"
@@ -309,7 +316,7 @@
           </article>
 
           <article class="event-card">
-            <img src="https://picsum.photos/id/274/600/300" alt="" />
+            <img src="https://picsum.photos/id/274/600/300" width="600" height="300" alt="Upplysta reklamskyltar i en stad på natten" />
             <!-- heart icon -->
             <svg
               class="event-heart"
