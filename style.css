@@ -35,6 +35,11 @@
 
   /* Spacing */
   --spacing: 0.25rem;
+  --button-padding: 0.3rem 1.65rem;
+  --control-radius: 0.2rem
+  --space-sm: calc(var(--spacing) * 2); /* 0.5rem */
+  --space-md: calc(var(--spacing) * 4); /* 1rem */
+  --font-weight-semibold: 600;
 }
 
 /* ==========================================
@@ -167,6 +172,24 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   border: 0;
 }
 
+
+.skip-link {
+  position: absolute;
+  inset-block-start: -100%;
+  inset-inline-start: 1rem;
+  z-index: 1000;
+  background-color: var(--white);
+  color: var(--gray-900);
+  font-weight: 700;
+  padding: 0.5rem 1rem;
+  border: 0.125rem solid currentColor;
+  border-radius: 0.25rem;
+
+  &:focus-visible {
+    inset-block-start: 1rem;
+  }
+}
+
 /* ==== Header ==== */
 
 header {
@@ -193,7 +216,7 @@ header {
 .signup-link {
   background-color: var(--purple-600);
   color: var(--white);
-  padding: 0.3rem 1.65rem;
+  padding: var(--button-padding);
   border-radius: 0.25rem;
 }
 
@@ -203,7 +226,7 @@ header {
   font-size: 1.3rem;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--space-sm);
   margin-right: auto;
 }
 
@@ -247,21 +270,21 @@ header nav a[aria-current="page"] {
 .hero-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: var(--space-md);
   font-size: 1rem;
 
   :first-child {
     background-color: var(--purple-600);
     color: var(--white);
-    padding: 0.3rem 1.65rem;
-    border-radius: 0.2rem;
+    padding: var(--button-padding);
+    border-radius: var(--control-radius)
   }
 
   :nth-child(2) {
     background-color: var(--gray-50);
     color: var(--purple-600);
-    padding: 0.3rem 1.65rem;
-    border-radius: 0.2rem;
+    padding: var(--button-padding);
+    border-radius: var(--control-radius);
     border: 1px solid var(--purple-600);
   }
 }
@@ -285,7 +308,7 @@ header nav a[aria-current="page"] {
   grid-template-areas:
     "image1 image2"
     "image1 image3";
-  gap: 0.5rem;
+  gap: var(--space-sm);
   aspect-ratio: 5 / 4;
   align-self: start;
   padding-block-end: 2rem;
@@ -334,9 +357,8 @@ header nav a[aria-current="page"] {
     align-self: end;
     background-color: var(--purple-600);
     color: var(--white);
-    padding-block: 0.3rem;
-    padding-inline: 1.65rem;
-    border-radius: 0.2rem;
+    padding: var(--button-padding);
+    border-radius: var(--control-radius);
     white-space: nowrap;
   }
 }
@@ -350,7 +372,7 @@ header nav a[aria-current="page"] {
   select {
     padding-block: 0.3rem;
     padding-inline-start: 0.5rem;
-    border-radius: 0.2rem;
+    border-radius: var(--control-radius);
     border: 1px solid var(--gray-300);
   }
 }
@@ -368,7 +390,7 @@ header nav a[aria-current="page"] {
   a {
     color: var(--purple-800);
     font-size: clamp(0.8125rem, 0.4375rem + 2vw, 1rem);
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
     white-space: nowrap;
     align-self: end;
   }
@@ -377,7 +399,7 @@ header nav a[aria-current="page"] {
 .event-cards-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
-  gap: 1rem;
+  gap: var(--space-md);
 }
 
 .event-card {
@@ -402,7 +424,7 @@ header nav a[aria-current="page"] {
 
   h3 {
     font-size: 1.125rem;
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
     line-height: 1.25;
     margin-block-end: 0.25rem;
   }
@@ -424,11 +446,11 @@ header nav a[aria-current="page"] {
 }
 
 .event-card:nth-child(2) .badge {
-  color: var(--emerald-800);
+  color: oklch(from var(--emerald-800) 42% c h);
 }
 
 .event-card:nth-child(3) .badge {
-  color: var(--orange-800);
+  color: oklch(from var(--orange-800) 42% c h);
 }
 
 .event-card:nth-child(4) .badge {
@@ -455,13 +477,13 @@ header nav a[aria-current="page"] {
 .benefit {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: var(--space-md);
 }
 
 .benefit-text {
   h3 {
     font-size: clamp(1rem, 3vw, 1.125rem);
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
     line-height: 1.25;
     margin-block-end: 0.25rem;
   }
@@ -489,14 +511,14 @@ header nav a[aria-current="page"] {
 
   h2 {
     text-transform: uppercase;
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
     margin-block-end: 0.5rem;
   }
 
   nav ul,
   .footer-contact address {
     display: grid;
-    gap: 0.5rem;
+    gap: var(--space-sm);
     color: var(--gray-300);
   }
 }
@@ -504,14 +526,14 @@ header nav a[aria-current="page"] {
 .footer-grid {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr 1fr;
-  gap: 1rem;
+  gap: var(--space-md);
   padding-block: 2rem;
 }
 
 .footer-brand {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: var(--space-md);
 
   p {
     max-inline-size: 34ch;
@@ -520,7 +542,7 @@ header nav a[aria-current="page"] {
 
 .social-media-icons {
   display: flex;
-  gap: 1rem;
+  gap: var(--space-md);
 
   a > svg {
     flex-shrink: 0;
@@ -538,7 +560,7 @@ header nav a[aria-current="page"] {
   font-size: 1.3rem;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--space-sm);
   margin-right: auto;
 }
 
